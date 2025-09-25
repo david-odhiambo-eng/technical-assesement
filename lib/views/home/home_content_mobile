@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+import 'package:tectnical_assessment/widgets/text_animation.dart';
+import 'package:tectnical_assessment/widgets/navigationBar/explore_buton.dart';
+
+class HomeContentMobile extends StatelessWidget {
+  const HomeContentMobile({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      mainAxisSize: MainAxisSize.max,
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        AnimatedText(),
+        SizedBox(height: 100),
+        Explore()
+      ],
+    );
+  }
+}
